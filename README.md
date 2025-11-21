@@ -20,8 +20,6 @@ I research, design, and build governance-ready AI and data tools that help inves
 - [PQC-Migration-Governance-Copilot](https://github.com/TanyaMatanda/PQC-Migration-Governance-Copilot) — Governance advisor for post-quantum cryptography migration — readiness assessments, inventories, vendor evaluation, and board materials.
 - [Succession-Economy-Intelligence-Agent-](https://github.com/TanyaMatanda/Succession-Economy-Intelligence-Agent-) — AI strategist for modeling ownership transitions, continuity risk, and the economics of succession across organizations.
 
-(If you want a different ordering or to highlight additional repos such as Family-Office-Resilience or Pension-Governance-, tell me which ones to swap in.)
-
 ---
 
 ## Skills & focus areas
