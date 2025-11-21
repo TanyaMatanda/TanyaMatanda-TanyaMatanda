@@ -39,5 +39,3 @@ Governance · Investment research · Applied AI · Model governance · Risk fram
 ![Stats](https://github-readme-stats.vercel.app/api?username=TanyaMatanda&show_icons=true&theme=default)
 
 ---
-
-If you want a more personal tone, a shorter bio, or to feature different projects (or 3 instead of 5), I can update this and then push the file for you once I have push access and the target branch.
